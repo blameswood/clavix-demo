@@ -1,0 +1,5 @@
+
+> jwt-auth-backend@1.0.0 dev
+> ts-node-dev --respawn src/server.ts
+
+sh: ts-node-dev: command not found

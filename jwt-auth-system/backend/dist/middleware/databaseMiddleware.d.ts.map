@@ -1,0 +1,1 @@
+{"version":3,"file":"databaseMiddleware.d.ts","sourceRoot":"","sources":["../../src/middleware/databaseMiddleware.ts"],"names":[],"mappings":"AAAA,OAAO,GAAG,MAAM,KAAK,CAAA;AAGrB;;;GAGG;AACH,wBAAsB,kBAAkB,CAAC,GAAG,EAAE,GAAG,CAAC,OAAO,EAAE,IAAI,EAAE,GAAG,CAAC,IAAI,GAAG,OAAO,CAAC,IAAI,CAAC,CAQxF;AAED,eAAe,kBAAkB,CAAA"}

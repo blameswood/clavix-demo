@@ -1,0 +1,23 @@
+
+> jwt-auth-backend@1.0.0 dev
+> node --loader ts-node/esm/transpile-only src/server.ts
+
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'ts-node' imported from /Users/sandi/ai-wp/clavix-demo/jwt-auth-system/backend/
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:316:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:858:18)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at nextResolve (node:internal/modules/esm/hooks:785:28)
+    at AsyncLoaderHooksOnLoaderHookWorker.resolve (node:internal/modules/esm/hooks:271:30)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:712:37)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:293:38)
+    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:36)
+    at TracingChannel.tracePromise (node:diagnostics_channel:350:14) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.11.1
